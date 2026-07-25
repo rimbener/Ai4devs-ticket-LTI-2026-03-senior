@@ -1,0 +1,88 @@
+.AddCandidateForm-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  overflow-y: auto;
+  padding: 2rem 1rem;
+  z-index: 1000;
+}
+
+.AddCandidateForm {
+  background: #ffffff;
+  color: #282c34;
+  border-radius: 8px;
+  padding: 1.5rem;
+  width: 100%;
+  max-width: 640px;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.AddCandidateForm-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.AddCandidateForm-field label {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.AddCandidateForm-field input,
+.AddCandidateForm-field textarea {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.AddCandidateForm-fieldset {
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 1rem;
+}
+
+.AddCandidateForm-row {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+
+.AddCandidateForm-error {
+  color: #b00020;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.AddCandidateForm-serverError {
+  background: #fdecea;
+  color: #b00020;
+  padding: 0.75rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.AddCandidateForm-success {
+  color: #1b5e20;
+  font-weight: 600;
+}
+
+.AddCandidateForm-actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
+
+@media (max-width: 480px) {
+  .AddCandidateForm {
+    padding: 1rem;
+  }
+}
